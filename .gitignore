@@ -1,0 +1,9 @@
+# Grafana data (if created later)
+grafana-data/
+
+# Docker
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
